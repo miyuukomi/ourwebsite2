@@ -24,7 +24,7 @@ const translations = {
     nav_track: { en: "♡ track order", my: "♡ အော်ဒါခြေရာခံရန် ", zh: "♡ 订单追踪 " },
     nav_review: { en: "♡ leave review", my: "♡ အကြံပြုချက်ပေးရန် ", zh: "♡ 留下评价 " },
     nav_about: { en: "♡ about us", my: "♡ ဆိုင်လေးအကြောင်း ", zh: "♡ 关于我们 " },
-    nav_tutorial: { en: "♡ tutorials ", my: "♡ လမ်းညွှန်ဗီဒီယိုလေးတွေ ", zh: "♡ 使用教程 " },
+    nav_shipping: { en: "♡ shipping costs", my: "♡ ပို့ဆောင်ခ တွက်ချက်ရန်", zh: "♡ 运费计算 " },
     nav_contactus: { en: "♡ contact us", my: "♡ ဆက်သွယ်ရန် ", zh: "♡ 联系我们 " },
 
     /* ──  footer ── */
@@ -265,7 +265,7 @@ const translations = {
         my: "ဤတွက်ချက်မှုတွင် ပြည်ပပို့ဆောင်ခ မပါဝင်သေးပါရှင့်။ ပစ္စည်းရောက်ရှိချိန်မှသာ ပေးချေရမည် ဖြစ်ပါသည်။ အော်ဒါမတင်မီ ပို့ဆောင်ခကို ပို့ဆောင်ခတွက်ချက်စက်တွင် ကြိုတင်တွက်ချက်ကြည့်နိုင်ပါတယ်ရှင့်။",
         zh: "当前计算结果不包含国际运费，运费需在到货后结算。下单前您可以通过我们的运费计算器提前估算。"
     },
-        order_calc_disclaimer2: {
+    order_calc_disclaimer2: {
         en: "As of July 6, 2026, the expected waiting time is 1-2 weeks after warehouse arrival. However, due to the new Thai Airways excess baggage policy, shipping times may extend up to a month. By clicking CHECKOUT you acknowledge and accept these potential delays.",
         my: "၀၂၆ ခုနှစ်၊ ဇူလိုင်လ ၇ ရက်နေ့မှစ၍ ဂိုဒေါင်သို့ ပစ္စည်းရောက်ရှိပြီးနောက် မျှော်မှန်းစောင့်ဆိုင်းချိန်မှာ ၁ ပတ်မှ ၂ ပတ်အထိ ဖြစ်ပါသည်။သို့သော်လည်း ထိုင်းလေကြောင်းလိုင်း (Thai Airways) ၏ ဝန်စည်အပိုသယ်ဆောင်ခွင့်ဆိုင်ရာ မူဝါဒအသစ်ကြောင့် ပစ္စည်းပို့ဆောင်ချိန်မှာ တစ်လအထိ ကြာမြင့်နိုင်ပါသည်ရှင့်။Checkout ကို နှိပ်ခြင်းဖြင့် ဤသို့ ကြန့်ကြာမှုများ ရှိလာနိုင်သည်ကို သင်မှ သိရှိနားလည်ပြီး သဘောတူလက်ခံရာ ရောက်ပါသည်။",
         zh: "自 2026年7月7日 起，宝贝到达仓库后的预计等待时间为 1–2 周。但由于泰国航空（Thai Airways）出台了最新的超重行李政策，物流运输时间可能会延长 长达一个月 噢。点击 “Checkout” 结算即代表宝子已明确知悉并接受上述可能出现的延误情况。。"
@@ -315,7 +315,7 @@ const translations = {
         my: "ကိုယ်တိုင်မှာယူလိုသူများအတွက် သီးသန့်လိပ်စာအချက်အလက် ပံ့ပိုးပေးခြင်း",
         zh: "为您分配专属的私人转运海外仓收货地址。"
     },
-   thai_fb: {
+    thai_fb: {
         en: "buy from facebook.",
         my: "Facebook ဆိုင်များမှ မှာယူခြင်း။",
         zh: "支持 Facebook 线上采买。"
@@ -335,7 +335,7 @@ const translations = {
         my: "ထိုင်းနိုင်ငံ၏ အမျိုးမျိုးသော အွန်လိုင်းဈေးကွက်များမှ ရှာဖွေမှာယူနိုင်ပါတယ်ရှင့်။",
         zh: "协助您在各种线上多元购物平台挑选并采购商品。"
     },
-   thai_pfoward: {
+    thai_pfoward: {
         en: "QR payment",
         my: " QR ငွေပေးချေခြင်",
         zh: "QR 付款"
@@ -345,7 +345,6 @@ const translations = {
         my: "သင့်ရဲ့ ငွေချေ QR Code ကို စကန်ဖတ်ပြီး ထိုင်းဝဘ်ဆိုက်များမှ ငွေပေးချေမှုလုပ်ငန်းစဉ်များကို ညီမတို့ဘက်က ရှင်းလင်းဆောင်ရွက်ပေးနိုင်ပါသည်ရှင့်",
         zh: "我们可以通过扫描你的付款二维码，来帮你处理泰国网站的订单结算/代付哈~ "
     },
-
 
     order_alert_empty_cart: {
         en: "please add at least one item to your cart before checking out ♡",
@@ -372,8 +371,6 @@ const translations = {
         my: "ခေတ္တစောင့်ဆိုင်းပေးပါဦးနော်... ♡",
         zh: "正在为您跳转中... ♡"
     },
-
-    
 
     /* ── tutorial/index.html ── */
     tutorial_title: {
@@ -463,13 +460,13 @@ const translations = {
         my: "ဥပမာ love-xxx-xxx-xxxx",
         zh: "例如 love-xxx-xxx-xxxx"
     },
-   track_step_placed: { en: "order placed", my: "အော်ဒါတင်ပြီးပါပြီ", zh: "订单已提交" },
+    track_step_placed: { en: "order placed", my: "အော်ဒါတင်ပြီးပါပြီ", zh: "订单已提交" },
     track_step_purchased: { en: "purchased", my: "ဝယ်ယူပြီးပါပြီ", zh: "商品已采购" },
-       track_step_warehouse: { en: "arrived at warehouse", my: "ဂိုဒေါင်သို့ ရောက်ရှိ", zh: "已送达海外仓" },
-        track_step_transit: { en: "in transit to myanmar", my: "မြန်မာနိုင်ငံသို့ ပို့ဆောင်နေဆဲ", zh: "国际物流发往缅甸中" },
-        track_step_yangon: { en: "arrived in yangon", my: "ရန်ကုန်သို့ ရောက်ရှိပါပြီ", zh: "已抵达仰光" },
-       track_step_outfordelivery: { en: "out for delivery", my: "ပို့ဆောင်ရန် ထွက်ခွာပါပြီ", zh: "国内派送中" },
-        track_step_delivered: { en: "delivered", my: "ပို့ဆောင်ပြီးပါပြီ", zh: "商品已签收" },
+    track_step_warehouse: { en: "arrived at warehouse", my: "ဂိုဒေါင်သို့ ရောက်ရှိ", zh: "已送达海外仓" },
+    track_step_transit: { en: "in transit to myanmar", my: "မြန်မာနိုင်ငံသို့ ပို့ဆောင်နေဆဲ", zh: "国际物流发往缅甸中" },
+    track_step_yangon: { en: "arrived in yangon", my: "ရန်ကုန်သို့ ရောက်ရှိပါပြီ", zh: "已抵达仰光" },
+    track_step_outfordelivery: { en: "out for delivery", my: "ပို့ဆောင်ရန် ထွက်ခွာပါပြီ", zh: "国内派送中" },
+    track_step_delivered: { en: "delivered", my: "ပို့ဆောင်ပြီးပါပြီ", zh: "商品已签收" },
     track_msg_empty: {
         en: "please enter a tracking identification sequence ♡ ",
         my: "ကျေးဇူးပြု၍ Tracking number ကို ဖြည့်စွက်ပေးပါဦးနော် ♡ ",
@@ -560,7 +557,7 @@ const translations = {
     about_philosophy_p1: {
         en: "we don't just see this as logistics. we see it as handling little pieces of joy, and every item is treated with love no matter how small it is..",
         my: "ကျွန်ုပ်တို့က ဒါကို ပစ္စည်းသယ်ယူပို့ဆောင်ရေး (Logistics) သက်သက်တင်ဟု မမြင်ပါဘူးရှင့်။ ပျော်ရွှင်မှု အစိတ်အပိုင်းသေးသေးလေးတွေကို ကိုင်တွယ်ပေးနေရတာလို့ ခံယူထားပြီး၊ ဘယ်လောက်ပဲ သေးငယ်တဲ့ ပစ္စည်းဖြစ်ပါစေ မေတ္တာအပြည့်နဲ့ သေသေချာချာ တန်ဖိုးထား ဂရုစိုက်ပေးပါတယ်ရှင့်။",
-        zh: "在我们眼中，这不仅仅是单纯的跨国物流，更是每一份喜悦与期待的传递。无论是多么小巧的物件，我们都会倾注满满的细心与爱护去对待。"
+        zh: "在我眼中，这不仅仅是单纯的跨国物流，更是每一份喜悦与期待的传递。无论是多么小巧的物件，我们都会倾注满满的细心与爱护去对待。"
     },
     about_philosophy_p2: {
         en: "as a student-run service, we promise transparent pricing, gentle communication, and a service that feels less like a transaction and more like a favor from a friend.",
@@ -593,40 +590,48 @@ const translations = {
         zh: "在这里快速检索各类常见疑问的解答。"
     },
 
-    /* ── contactus/index.html ── */
+   /* ── contactus/index.html ── */
+    contact_badge: {
+        en: "♡ Student-Run Studio",
+        my: "♡ ကျောင်းသူတစ်ဦးတည်း ဦးစီးသော စတူဒီယို",
+        zh: "♡ 大学生独立运营"
+    },
     contact_title: {
         en: "leave a trace.",
         my: "leave a trace.",
         zh: "leave a trace."
     },
     contact_subtitle: {
-        en: "this service is operated by two uni stuents, but we always try  our best to reply as swiftly as possible. reach out if you have questions about an order, a specific item, or just want to say hi ♡",
-        my: "ဒီဝန်ဆောင်မှုလေးကို တက္ကသိုလ်ကျောင်းသူ နှစ်ယောက်တည်းနဲ့ လည်ပတ်နေတာ ဖြစ်ပေမဲ့ အမြဲတမ်း အမြန်ဆုံး ပြန်စာပို့ပေးနိုင်ဖို့ အစွမ်းကုန် ကြိုးစားနေပါတယ်ရှင့်။ အော်ဒါနဲ့ ပတ်သက်တာဖြစ်ဖြစ်၊ သီးသန့် ပစ္စည်းတစ်ခုခု အကြောင်းဖြစ်ဖြစ် မေးမြန်းချင်တာရှိရင် ဒါမှမဟုတ် လာပြီး နှုတ်ဆက်ချင်ရုံ သက်သက်ပဲ ဖြစ်ဖြစ် အချိန်မရွေး ဆက်သွယ်လာခဲ့ပေးပါဦးနော် ♡",
-        zh: "咱家小铺虽然只有两个大学生在兼职打理，但屋头每次都会拼尽全力、尽可能快地秒回宝子们哈。无论是关于订单、某件特定周边的疑问，还是单纯想来跟屋头打个招呼唠唠嗑，都随时欢迎戳屋头哈 ♡♡"
+        en: "this service is lovingly operated by a single university student, but i always try my best to reply as swiftly as possible. reach out if you have questions about an order, a specific item, or just want to say hi ♡",
+        my: "ဒီဝန်ဆောင်မှုလေးကို တက္ကသိုလ်ကျောင်းသူ တစ်ယောက်တည်းနဲ့ လည်ပတ်နေတာ ဖြစ်ပေမဲ့ အမြဲတမ်း အမြန်ဆုံး ပြန်စာပို့ပေးနိုင်ဖို့ အစွမ်းကုန် ကြိုးစားနေပါတယ်ရှင့်။ အော်ဒါနဲ့ ပတ်သက်တာဖြစ်ဖြစ်၊ သီးသန့် ပစ္စည်းတစ်ခုခု အကြောင်းဖြစ်ဖြစ် မေးမြန်းချင်တာရှိရင် ဒါမှမဟုတ် လာပြီး နှုတ်ဆက်ချင်ရုံ သက်သက်ပဲ ဖြစ်ဖြစ် အချိန်မရွေး ဆက်သွယ်လာခဲ့ပေးပါဦးနော် ♡",
+        zh: "咱家小铺虽然只有我一个大学生在兼职打理，但每次都会拼尽全力、尽可能快地回复大家哦。无论是关于订单、特定周边的疑问，还是单纯想来打个招呼，都随时欢迎来找我唠唠嗑呀 ♡"
     },
     contact_tg_label: {
-        en: "our official telegram channel",
-        my: "our official telegram channel",
-        zh: "我们的官方 Telegram 频道"
+        en: "official telegram channel",
+        my: "official Telegram Channel",
+        zh: "官方 Telegram 频道"
     },
     contact_fb_label: {
-        en: "our official facebook page",
+        en: "official facebook page",
         my: "official Facebook Page",
-        zh: "我们的官方 Facebook 主页"
+        zh: "官方 Facebook 主页"
     },
     contact_tt_label: {
-        en: "our official tiktok account ! ",
-        my: "oficial TikTok Account ဖြစ်ပါတယ်ရှင့်! ",
-        zh: "我们的官方 TikTok 账号！ "
+        en: "official tiktok account",
+        my: "official TikTok Account ဖြစ်ပါတယ်ရှင့်!",
+        zh: "官方 TikTok 账号"
     },
-
     contact_tele_label: {
-        en: "our official telegram account",
-        my: "our official telegram account",
-        zh: "我们的官方 Telegram 账号"
-    
+        en: "direct telegram dms",
+        my: "official Telegram Account (Direct DMs)",
+        zh: "Telegram 私信联系"
     },
-
+    contact_polaroid_caption: {
+        en: "pat minori's head for good luck! ☘️",
+        my: "ကံကောင်းဖို့ မီနိုရီခေါင်းလေးကို ပုတ်ပေးသွားပါဦး! ☘️",
+        zh: "摸摸实乃理的头带走好运吧！☘️"
+    },
+    
     /* ── terms/index.html ── */
     terms_back_link: {
         en: "← back to order",
@@ -815,16 +820,19 @@ window.setLanguage = function (lang) {
 window.applyTranslations = function (lang) {
     const activeLang = lang || window.getLang();
 
+    // Translate innerHTML for elements with data-i18n
     document.querySelectorAll('[data-i18n]').forEach(function (element) {
         const key = element.getAttribute('data-i18n');
         element.innerHTML = window.t(key);
     });
 
+    // Translate input placeholders
     document.querySelectorAll('[data-i18n-placeholder]').forEach(function (element) {
         const key = element.getAttribute('data-i18n-placeholder');
         element.placeholder = window.t(key);
     });
 
+    // Translate titles and page titles
     document.querySelectorAll('[data-i18n-title]').forEach(function (element) {
         const key = element.getAttribute('data-i18n-title');
         const text = window.t(key);
@@ -835,7 +843,7 @@ window.applyTranslations = function (lang) {
         }
     });
 
-    // Updated to check against data-lang instead of onclick
+    // Check against data-lang attribute to toggle active styling
     document.querySelectorAll('.lang-pill-btn').forEach(function (btn) {
         const btnLang = btn.getAttribute('data-lang');
         if (btnLang === activeLang) {
@@ -852,5 +860,16 @@ window.applyTranslations = function (lang) {
 };
 
 document.addEventListener('DOMContentLoaded', function () {
+    // Event delegation: auto-listen for clicks on .lang-pill-btn or any element with data-lang
+    document.addEventListener('click', function (e) {
+        const btn = e.target.closest('.lang-pill-btn, [data-lang]');
+        if (btn) {
+            const lang = btn.getAttribute('data-lang');
+            if (lang) {
+                window.setLanguage(lang);
+            }
+        }
+    });
+
     window.applyTranslations(window.getLang());
 });

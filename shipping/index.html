@@ -155,10 +155,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-top: 2.5rem;
             margin-bottom: 1.2rem;
-            border-top: 1px dashed var(--frame-gold);
-            padding-top: 1.5rem;
         }
 
         .section-title-row h3 {
@@ -183,34 +180,6 @@
             border-bottom-color: var(--text-dark);
         }
 
-        .country-selector {
-            display: flex;
-            gap: 1rem;
-            margin-bottom: 1rem;
-        }
-        .country-radio-card {
-            flex: 1;
-            border: 1px solid var(--frame-gold);
-            background: var(--crisp-white);
-            padding: 0.8rem 1rem;
-            border-radius: 0px;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-            font-family: 'LINE Seed JP', sans-serif;
-            font-size: 0.85rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--text-dark);
-            transition: all 0.2s ease;
-        }
-        .country-radio-card.active {
-            border-color: var(--text-dark);
-            background-color: var(--soft-blush) !important;
-        }
-
         .radio-circle {
             width: 10px;
             height: 10px;
@@ -222,7 +191,6 @@
             background: var(--crisp-white);
             flex-shrink: 0;
         }
-        .country-radio-card.active .radio-circle,
         .goods-card.selected .radio-circle {
             border-color: var(--text-dark);
             background: var(--text-dark) !important;
@@ -342,7 +310,7 @@
             padding-bottom: 0.5rem;
         }
         .manifest-breakdown {
-            max-height: 180px;
+            max-height: 220px;
             overflow-y: auto;
             margin-bottom: 0.5rem;
         }
@@ -408,23 +376,11 @@
         <div class="shipping-header">
             <h1 class="editorial-title" data-i18n="shipping_main_title">shipping calculator</h1>
             <p class="shipping-subtext" data-i18n="shipping_main_subtitle">predict shipping costs before checkout</p>
-            <div class="update-timestamp" id="live-date-stamp">last update: 06/20/2026</div>
+            <div class="update-timestamp" id="live-date-stamp">last update: 07/28/2026</div>
         </div>
 
         <div class="calc-container fade-up delay-2">
             <div class="selection-section white-editorial-card">
-                <h3 data-i18n="shipping_select_country_header">select a country</h3>
-                <div class="country-selector">
-                    <button type="button" class="country-radio-card active" id="btn-japan" onclick="setCountry('japan')">
-                        <div class="radio-circle"></div>
-                        <span data-i18n="shipping_country_jp">japan</span>
-                    </button>
-                    <button type="button" class="country-radio-card" id="btn-thailand" onclick="setCountry('thailand')">
-                        <div class="radio-circle"></div>
-                        <span data-i18n="shipping_country_th">thailand</span>
-                    </button>
-                </div>
-
                 <div class="section-title-row">
                     <h3 data-i18n="shipping_select_goods_header">select the type of goods</h3>
                     <button type="button" class="clear-all-link" onclick="clearAllSelections()" data-i18n="shipping_clear_btn">clear choices</button>
@@ -455,33 +411,36 @@
     <button type="button" class="floating-summary-trigger" onclick="scrollToSummary()">see summary ↓</button>
 
     <script>
-        const baseFees = { japan: 9000, thailand: 4500 };
+        const baseFee = 10000;
 
         const itemCatalog = [
-            { id: 'standees', name: 'standees', jpPrice: 2500, thPrice: 1500 },
-            { id: 'cards', name: 'cards', jpPrice: 1500, thPrice: 1000 },
-            { id: 'shikishi', name: 'shikishi', jpPrice: 3000, thPrice: 1800 },
-            { id: 'figures', name: 'figures', jpPrice: 35000, thPrice: 30000 },
-            { id: 'minifigures', name: 'mini figures', jpPrice: 1900, thPrice: 1400 },
-            { id: 'badges', name: 'pin badges', jpPrice: 1000, thPrice: 1000 },
-            { id: 'plushies10', name: 'plushies (≤10cm)', jpPrice: 5000, thPrice: 4000 },
-            { id: 'plushies20', name: 'plushies (20cm)', jpPrice: 9000, thPrice: 7000 },
-            { id: 'plushies30', name: 'plushies (30cm)', jpPrice: 15000, thPrice: 13000 },
-            { id: 'plushiesMore', name: 'plushies (>30cm)', jpPrice: 20000, thPrice: 20000 },
-            { id: 'postcards', name: 'postcards', jpPrice: 1000, thPrice: 1000 },
-            { id: 'manga', name: 'manga', jpPrice: 9000, thPrice: 8000 },
-            { id: 'cd', name: 'cd', jpPrice: 3000, thPrice: 2000 },
-            { id: 'cloth', name: 'cloth (towels)', jpPrice: 4000, thPrice: 2500 },
-            { id: 'files', name: 'files', jpPrice: 1800, thPrice: 1100 },
-            { id: 'stickers', name: 'stickers', jpPrice: 1200, thPrice: 800 },
-            { id: 'plasticDisplay', name: 'plastic display cards', jpPrice: 2200, thPrice: 1400 },
-            { id: 'acrylicItems', name: 'acrylic items', jpPrice: 2400, thPrice: 1600 },
-            { id: 'toteBags', name: 'tote bags & pouches', jpPrice: 4800, thPrice: 3200 },
-            { id: 'mochiMascots', name: 'mochi mascots / rounds', jpPrice: 2800, thPrice: 1900 },
-            { id: 'other', name: 'other / custom size', jpPrice: 0, thPrice: 0 }
+            { id: 'standees', name: 'standees', price: 4500 },
+            { id: 'cards', name: 'cards', price: 1500 },
+            { id: 'shikishi', name: 'shikishi', price: 4000 },
+            { id: 'figures', name: 'figures (scale / boxed)', price: 60000 },
+            { id: 'minifigures', name: 'mini figures / nendoroids', price: 14500 },
+            { id: 'badges', name: 'pin badges', price: 2800 },
+            { id: 'plushies10', name: 'plushies (≤10cm)', price: 4500 },
+            { id: 'plushies20', name: 'plushies (20cm)', price: 12000 },
+            { id: 'plushies30', name: 'plushies (30cm)', price: 29000 },
+            { id: 'plushiesMore', name: 'plushies (>30cm)', price: 50000 },
+            { id: 'postcards', name: 'postcards', price: 1500 },
+            { id: 'posters', name: 'posters (rolled / tubed)', price: 10000 },
+            { id: 'manga', name: 'manga', price: 11000 },
+            { id: 'photobooks', name: 'photobooks & artbooks', price: 39000 },
+            { id: 'cd', name: 'cd', price: 11000 },
+            { id: 'cloth', name: 'cloth (towels / wall scrolls)', price: 13000 },
+            { id: 'files', name: 'clear files', price: 2800 },
+            { id: 'stickers', name: 'stickers', price: 1000 },
+            { id: 'plasticDisplay', name: 'plastic display cards', price: 2200 },
+            { id: 'acrylicItems', name: 'acrylic keychains & items', price: 3500 },
+            { id: 'toteBags', name: 'tote bags & pouches', price: 10000 },
+            { id: 'mochiMascots', name: 'mochi mascots / rounds', price: 5000 },
+            { id: 'animePerfume', name: 'anime character perfume (handcarry)', price: 0 },
+            { id: 'animeCosmetics', name: 'anime cosmetics & beauty (handcarry)', price: 0 },
+            { id: 'other', name: 'other / custom size', price: 0 }
         ];
 
-        let activeCountry = 'japan';
         let selectedItems = {}; 
 
         function scrollToSummary() {
@@ -490,7 +449,7 @@
 
         function applyLiveTimestamp() {
             const dateOptions = { year: 'numeric', month: 'long', day: 'numeric' };
-            const customDate = new Date('2026-07-06'); 
+            const customDate = new Date('2026-07-28'); 
             const formattedToday = customDate.toLocaleDateString('en-US', dateOptions);
             const prefix = window.getI18nText ? window.getI18nText('shipping_last_update') : "last update:";
             document.getElementById('live-date-stamp').innerText = `${prefix} ${formattedToday}`;
@@ -501,7 +460,7 @@
             container.innerHTML = '';
 
             itemCatalog.forEach(item => {
-                const price = activeCountry === 'japan' ? item.jpPrice : item.thPrice;
+                const price = item.price;
                 const isSelected = selectedItems[item.id] !== undefined;
                 const currentQty = isSelected ? selectedItems[item.id] : 1;
                 
@@ -514,9 +473,9 @@
                 card.className = `goods-card ${isSelected ? 'selected' : ''}`;
                 card.id = `card-${item.id}`;
 
-                let costString = price === 0 ? 'pending quote' : '+' + price.toLocaleString() + ' mmk each';
+                let costString = price === 0 ? 'inquire for quote' : '+' + price.toLocaleString() + ' mmk each';
                 if (window.getI18nText && price === 0) {
-                    costString = window.getI18nText('catalog_pending_quote') || 'pending quote';
+                    costString = window.getI18nText('catalog_pending_quote') || 'inquire for quote';
                 } else if (window.getI18nText) {
                     costString = `+${price.toLocaleString()} ${window.getI18nText('catalog_mmk_each') || 'mmk each'}`;
                 }
@@ -537,14 +496,6 @@
                 `;
                 container.appendChild(card);
             });
-        }
-
-        function setCountry(country) {
-            activeCountry = country;
-            document.getElementById('btn-japan').classList.toggle('active', country === 'japan');
-            document.getElementById('btn-thailand').classList.toggle('active', country === 'thailand');
-            generateGoodsGrid();
-            calculateGrandTotal();
         }
 
         function toggleItemSelect(id) {
@@ -583,17 +534,17 @@
         }
 
         function calculateGrandTotal() {
-            let runningSum = baseFees[activeCountry];
+            let runningSum = baseFee;
             const manifestList = document.getElementById('manifest-list');
             const baseFeeDisplay = document.getElementById('summary-base-fee');
             const totalDisplay = document.getElementById('summary-grand-total');
 
             manifestList.innerHTML = '';
-            baseFeeDisplay.innerText = `${baseFees[activeCountry].toLocaleString()} MMK`;
+            baseFeeDisplay.innerText = `${baseFee.toLocaleString()} MMK`;
 
             Object.keys(selectedItems).forEach(itemId => {
                 const itemMeta = itemCatalog.find(i => i.id === itemId);
-                const itemPrice = activeCountry === 'japan' ? itemMeta.jpPrice : itemMeta.thPrice;
+                const itemPrice = itemMeta.price;
                 const quantity = selectedItems[itemId];
                 const itemTotalCost = itemPrice * quantity;
 

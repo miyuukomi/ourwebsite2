@@ -113,16 +113,38 @@
             border-bottom: 1px dashed var(--type-dusty-mauve);
         }
 
-        .postmark {
-            position: absolute;
-            top: -20px;
-            left: 50%;
-            transform: translateX(-50%) rotate(8deg);
-            width: 110px;
-            height: 110px;
-            color: var(--type-dusty-mauve);
-            opacity: 0.25;
-            pointer-events: none;
+        .hero-kicker {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.9rem;
+            margin-bottom: 1.4rem;
+            font-family: 'LINE Seed JP', sans-serif;
+            font-size: 0.68rem;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--accent-antique-rose);
+            opacity: 0.85;
+        }
+
+        .hero-kicker-line {
+            width: 34px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--type-dusty-mauve));
+        }
+
+        .hero-kicker-line:last-child {
+            background: linear-gradient(90deg, var(--type-dusty-mauve), transparent);
+        }
+
+        @media (max-width: 768px) {
+            .hero-kicker {
+                font-size: 0.6rem;
+                gap: 0.5rem;
+            }
+            .hero-kicker-line {
+                width: 18px;
+            }
         }
 
         .services-ribbons-container {
@@ -360,27 +382,18 @@
         
         <section class="hero-collage-section choices-container fade-up delay-1">
             <div class="hero-center-content">
-                <svg class="postmark" viewBox="0 0 200 200" aria-hidden="true">
-                    <path id="postmarkCircle" d="M 100,100 m -78,0 a 78,78 0 1,1 156,0 a 78,78 0 1,1 -156,0" fill="none"/>
-                    <text font-family="'LINE Seed JP', sans-serif" font-size="10" fill="currentColor">
-                        <textPath href="#postmarkCircle" startOffset="2%">✦ YANGON, MYANMAR ✦ PAR AVION ✦ EST. PARCEL POST ✦</textPath>
-                    </text>
-                    <circle cx="100" cy="100" r="42" fill="none" stroke="currentColor" stroke-width="1"/>
-                    <circle cx="100" cy="100" r="36" fill="none" stroke="currentColor" stroke-width="0.5"/>
-                    <text x="100" y="96" text-anchor="middle" font-family="'Playfair Display', serif" font-size="9" fill="currentColor">SENT</text>
-                    <text x="100" y="109" text-anchor="middle" font-family="'Playfair Display', serif" font-size="9" fill="currentColor">W/ LOVE</text>
-                </svg>
-                
+                <div class="hero-kicker" aria-hidden="true">
+                    <span class="hero-kicker-line"></span>
+                    <span>⚞^. .^⚟𖾕𖾝꙼ᩚ𛲕𖾟</span>
+                    <span class="hero-kicker-line"></span>
+                </div>
+
                 <h1 data-i18n="home_hero_title">all night, thinking of you.</h1>
-                <p class="tagline" data-i18n="home_tagline">bringing FUCLK world closer to you, one parcel at a time.</p>
+                <p class="tagline" data-i18n="home_tagline">bringing the world closer to you, one parcel at a time.</p>
                 
                 <div class="cta-wrapper">
                     <a href="/order" class="editorial-cta-btn" data-i18n="home_cta">place your order now 🎀</a>
-                    <div class="order-hint-text" data-i18n="home_tutorial_hint">
-                       need help? click <a href="/tutorial">here</a> to view tutorials!
-                    </div>
-                </div>
-            </div>
+                   
         </section>
 
         <div class="quick-highlights-line fade-up delay-2" data-i18n="home_highlights">

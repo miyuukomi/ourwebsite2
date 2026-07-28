@@ -6,28 +6,27 @@
     <title data-i18n-title="page_title_contact">contact us • allnightthinkingofyou.store</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400;1,400&family=LINE+Seed+JP:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
     
     <script src="/lang-switch.js"></script>
     <script src="/site-header.js"></script>
     <link rel="stylesheet" href="/style.css">
     
     <style>
-         :root {
+        :root {
             --ballet-pink-faint: #fff4f5;
             --ballet-stripe: #fbeee0;
             --crisp-white: #ffffff;
             --frame-gold: #d5b4a9;
-            --text-dark: #4a3b39;
+            --text-dark: var(--type-dusty-mauve, #4a3b39);
             --text-muted: #8e7673;
-            
             --pinstripe-pattern: linear-gradient(90deg, #ffffff 0px, #ffffff 6px, #fff5f6 6px, #fff5f6 12px);
         }
 
         body {
             background-color: var(--bg-porcelain);
-            color: var(--text-dark);
-            font-family: 'Baskervville', serif;
+            color: var(--type-dusty-mauve);
+            font-family: 'LINE Seed JP', sans-serif;
             font-size: 0.92rem;
             margin: 0;
             padding: 0;
@@ -35,20 +34,13 @@
             -webkit-font-smoothing: antialiased;
         }
 
-        .main-container {
-            max-width: 1100px;
-            margin: 4rem auto 6rem auto;
-            padding: 0 2rem;
-        }
-
-
         .contact-wrapper { 
-            max-width: 850px; 
-            margin: 5rem auto; 
+            max-width: 900px; 
+            margin: 4rem auto 6rem auto; 
             padding: 0 2rem; 
             display: grid; 
-            grid-template-columns: 1.2fr 1fr; 
-            gap: 5rem; 
+            grid-template-columns: 1.25fr 0.9fr; 
+            gap: 4.5rem; 
             align-items: center;
         }
 
@@ -56,54 +48,69 @@
             .contact-wrapper { 
                 grid-template-columns: 1fr; 
                 gap: 3.5rem; 
-                margin: 3rem auto;
+                margin: 2.5rem auto 4rem auto;
             } 
         }
 
+        /* ─── TITLE & NOTICE ─── */
         .page-title { 
-            font-size: 2.2rem; 
+            font-family: 'Playfair Display', serif;
+            font-size: 2.4rem; 
             font-weight: 400; 
             color: var(--type-dusty-mauve); 
-            margin-bottom: 0.8rem; 
-            text-transform: lowercase;
-            font-style: italic;
-            letter-spacing: -0.01em;
+            margin-bottom: 1rem; 
+            letter-spacing: 0.02em;
+        }
+
+        .solo-store-badge {
+            display: inline-block;
+            background: var(--ballet-pink-faint);
+            border: 1px solid var(--frame-gold);
+            padding: 0.35rem 0.85rem;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--type-dusty-mauve);
+            margin-bottom: 1.2rem;
+            border-radius: 20px;
         }
 
         .contact-subtitle { 
-            font-style: italic; 
-            color: var(--text-light-sepia); 
+            font-family: 'LINE Seed JP', sans-serif;
+            font-size: 0.88rem; 
+            line-height: 1.7;
+            color: var(--type-dusty-mauve);
             margin-bottom: 2.5rem; 
-            font-size: 0.85rem; 
-            line-height: 1.6;
             opacity: 0.9;
         }
 
+        /* ─── SOCIAL LINKS ─── */
         .social-list { 
             display: flex; 
             flex-direction: column; 
-            gap: 1.2rem; 
+            gap: 1rem; 
         }
 
         .social-row { 
             display: flex; 
             justify-content: space-between; 
             align-items: center; 
-            padding-bottom: 0.7rem; 
-            border-bottom: 1px dashed var(--border-soft); 
+            padding: 0.85rem 0; 
+            border-bottom: 1px dashed var(--frame-gold); 
             text-decoration: none; 
             color: var(--type-dusty-mauve); 
-            transition: all 0.3s ease;
+            transition: all 0.35 cubic-bezier(0.25, 1, 0.5, 1);
         }
 
         .social-row:hover { 
             border-bottom-color: var(--accent-antique-rose);
-            padding-left: 4px;
+            padding-left: 6px;
         }
 
         .social-row:hover .platform {
             color: var(--accent-antique-rose);
-            font-style: italic;
+            font-weight: 700;
         }
 
         .social-row:hover .handle {
@@ -111,17 +118,21 @@
         }
 
         .platform { 
-            font-size: 0.85rem; 
+            font-size: 0.82rem; 
+            font-weight: 400;
             text-transform: lowercase;
+            letter-spacing: 0.03em;
             transition: color 0.3s ease;
         } 
         
         .handle { 
+            font-family: 'Baskervville', serif;
             font-style: italic; 
-            font-size: 0.75rem; 
-            color: var(--text-light-sepia);
+            font-size: 0.82rem; 
+            color: var(--text-muted);
         }
 
+        /* ─── POLAROID & MOODBOARD ─── */
         .mood-board { 
             display: flex; 
             flex-direction: column; 
@@ -132,9 +143,9 @@
         .polaroid-frame { 
             background: #ffffff; 
             padding: 1.2rem 1.2rem 2.8rem 1.2rem; 
-            box-shadow: 0 6px 20px rgba(184, 115, 116, 0.05); 
-            border: 1px solid var(--border-soft); 
-            transform: rotate(-1.5deg); 
+            box-shadow: 0 10px 25px rgba(92, 75, 73, 0.08); 
+            border: 1px solid var(--frame-gold); 
+            transform: rotate(-1.8deg); 
             width: 100%;
             max-width: 290px; 
             box-sizing: border-box;
@@ -142,13 +153,18 @@
             cursor: pointer;
             user-select: none;
             -webkit-user-select: none;
+            transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .polaroid-frame:hover {
+            transform: rotate(0deg) scale(1.02);
         }
 
         .photo-placeholder { 
             width: 100%; 
             aspect-ratio: 1 / 1;
             background-color: var(--bg-porcelain); 
-            border: 1px solid rgba(235, 211, 213, 0.4);
+            border: 1px solid rgba(213, 180, 169, 0.4);
             background-size: cover; 
             background-position: center; 
         }
@@ -156,15 +172,16 @@
         .polaroid-caption { 
             font-family: 'Baskervville', serif; 
             font-style: italic; 
-            font-size: 0.75rem; 
+            font-size: 0.78rem; 
             text-align: center; 
             margin-top: 1.2rem; 
-            color: var(--text-light-sepia); 
+            color: var(--text-muted); 
             line-height: 1.4;
             text-transform: lowercase;
             display: block;
         }
 
+        /* ─── PARTICLES ─── */
         .pop-particle {
             position: fixed;
             pointer-events: none;
@@ -190,24 +207,27 @@
     
     <main class="contact-wrapper fade-up delay-1">
         <div>
+            <span class="solo-store-badge" data-i18n="contact_badge">♡ Student-Run Studio</span>
             <h1 class="page-title" data-i18n="contact_title">leave a trace.</h1>
-            <p class="contact-subtitle" data-i18n="contact_subtitle">i operate this service between my university classes, but i always try my best to reply as swiftly as possible. reach out if you have questions about an order, a specific item, or just want to say hi ♡</p>
+            <p class="contact-subtitle" data-i18n="contact_subtitle">
+                this studio is lovingly operated by a single university student balancing lectures, exams, and packaging orders. every inquiry is answered with care — please feel free to reach out with questions about your order, item availability, or simply to send a quiet hello ♡
+            </p>
             
             <div class="social-list">
-                <a href="https://www.t.me/allnightthinkingofyou" class="social-row">
-                    <span class="platform" data-i18n="contact_tg_label">our official telegram channel</span>
+                <a href="https://www.t.me/allnightthinkingofyou" target="_blank" rel="noopener" class="social-row">
+                    <span class="platform" data-i18n="contact_tg_label">official telegram channel</span>
                     <span class="handle">@allnightthinkingofyou</span>
                 </a>
-                <a href="https://www.facebook.com/profile.php?id=61586968906190" class="social-row">
-                    <span class="platform" data-i18n="contact_fb_label">our official facebook page</span>
+                <a href="https://www.facebook.com/profile.php?id=61586968906190" target="_blank" rel="noopener" class="social-row">
+                    <span class="platform" data-i18n="contact_fb_label">official facebook page</span>
                     <span class="handle">all night thinking of you</span>
                 </a>
-                <a href="https://www.tiktok.com/@allnightthinkingofyou" class="social-row">
-                    <span class="platform" data-i18n="contact_tt_label">our official tiktok account ! </span>
+                <a href="https://www.tiktok.com/@allnightthinkingofyou" target="_blank" rel="noopener" class="social-row">
+                    <span class="platform" data-i18n="contact_tt_label">official tiktok account</span>
                     <span class="handle">@allnightthinkingofyou</span>
                 </a>
-                <a href="https://t.me/allnightthinkingofu" class="social-row">
-                    <span class="platform" data-i18n="contact_tele_label">our telegram acc ! </span>
+                <a href="https://t.me/allnightthinkingofu" target="_blank" rel="noopener" class="social-row">
+                    <span class="platform" data-i18n="contact_tele_label">direct telegram dms</span>
                     <span class="handle">@allnightthinkingofu</span>
                 </a>
             </div>
@@ -215,8 +235,8 @@
         
         <div class="mood-board">
             <div class="polaroid-frame" id="clover-trigger">
-                <div class="photo-placeholder" style="background-image: url(https://i.redd.it/cards-for-the-event-lets-stream-together-wedding-live-v0-lpfu2na2go3d1.jpg?width=2048&format=pjpg&auto=webp&s=193ef50a15ce37aec846e9299ec9e261f14d02c3);"></div>
-                <span class="polaroid-caption">pat minori's head for goodluck!</span>
+                <div class="photo-placeholder" style="background-image: url('https://i.redd.it/cards-for-the-event-lets-stream-together-wedding-live-v0-lpfu2na2go3d1.jpg?width=2048&format=pjpg&auto=webp&s=193ef50a15ce37aec846e9299ec9e261f14d02c3');"></div>
+                <span class="polaroid-caption" data-i18n="contact_polaroid_caption">pat minori's head for good luck! ☘️</span>
             </div>
         </div>
     </main>
@@ -233,7 +253,6 @@
                 console.log("Audio couldn't play. Double-check your file path or filename spelling!", err);
             });
 
-            // 2. Particle Engine (Three-leaf clovers + Pink Confetti)
             const particleCount = 12; 
             
             for (let i = 0; i < particleCount; i++) {
@@ -247,7 +266,7 @@
                     particle.style.width = (5 + Math.random() * 6) + 'px';
                     particle.style.height = (5 + Math.random() * 6) + 'px';
                     
-                    const pinkShades = ['#ffccd5', '#ffb3c1', '#ffc6ff', '#fbc4ab', '#ff9aa2'];
+                    const pinkShades = ['#ffccd5', '#ffb3c1', '#d5b4a9', '#fbeee0', '#e8a598'];
                     particle.style.backgroundColor = pinkShades[Math.floor(Math.random() * pinkShades.length)];
                     particle.style.borderRadius = Math.random() > 0.5 ? '50%' : '1px'; 
                 }
